@@ -26,11 +26,6 @@ I value clean code, continuous learning, teamwork, and attention to the user's n
 ![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3)
 ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git)
 
-## GitHub Stats
-
-![Mateus's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mateus-afonsodev&show_icons=true&hide_border=true&theme=transparent)
-
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mateus-afonsodev&layout=compact&hide_border=true&theme=transparent)
 
 ## Let's Connect
 
