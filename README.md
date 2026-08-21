@@ -1,16 +1,16 @@
 # Hi, I'm Mateus 👋
 
-### Web Developer | Python • Node.js • Next.js • React
+### Junior Web Developer | Python • Node.js • Next.js • React
 
-I'm a dedicated and fast-learning developer from Brazil with a strong passion for technology and programming. My goal is to build modern, responsive, and user-friendly web experiences that solve real-world problems.
+I'm a motivated Junior Web Developer from Brazil with a strong passion for technology and programming. I'm a fast learner who enjoys turning ideas into modern, responsive, and user-friendly digital experiences.
 
-I value clean code, continuous learning, teamwork, and attention to the user's needs. I'm currently improving my web development skills and learning how to create professional, scalable, and high-quality websites.
+I'm committed to improving my skills, writing clean code, and learning from every challenge. My goal is to grow professionally while contributing to projects that solve real-world problems and deliver value to users.
 
 - 🌎 Based in Brazil
-- 💻 Focused on full-stack web development
+- 💻 Junior Web Developer focused on full-stack development
 - 🌱 Currently improving my Node.js, React, Next.js, JavaScript, and Python skills
 - 🎯 Interested in websites, web applications, APIs, dashboards, and automation
-- 🤝 Open to employment, freelance projects, internships, and collaborations
+- 🤝 Open to junior positions, internships, freelance projects, and collaborations
 - 🌐 Available for global remote opportunities
 - 🗣️ Portuguese: Native | English: Intermediate
 - 🏋️ Outside of coding, I enjoy working out and pursuing personal growth
@@ -37,18 +37,3 @@ I value clean code, continuous learning, teamwork, and attention to the user's n
 ---
 
 > “The impossible only exists if you allow it to.”
-
-<!--
-**Mateus-afonsodev/Mateus-afonsodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
